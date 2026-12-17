@@ -1,10 +1,10 @@
 # Ensemble DNA methylation survival clock
 
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.mad.2026.112240-2F5D8A.svg)](https://doi.org/10.1016/j.mad.2026.112240)
-[![Journal: Mechanisms of Ageing and Development](https://img.shields.io/badge/Journal-Mech%20Ageing%20Dev%202026-2F5D8A.svg)](https://doi.org/10.1016/j.mad.2026.112240)
-[![Release](https://img.shields.io/github/v/release/dante-yg/Ensemble-Survival-Clock?color=2F5D8A)](https://github.com/dante-yg/Ensemble-Survival-Clock/releases)
-[![Python 3.9](https://img.shields.io/badge/python-3.9-3776AB.svg)](requirements.txt)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2F5D8A.svg)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.mad.2026.112240-0b5394.svg)](https://doi.org/10.1016/j.mad.2026.112240)
+[![Journal: Mechanisms of Ageing and Development](https://img.shields.io/badge/Journal-Mech%20Ageing%20Dev%202026-orange.svg)](https://doi.org/10.1016/j.mad.2026.112240)
+[![Release](https://img.shields.io/github/v/release/dante-yg/Ensemble-Survival-Clock?color=success)](https://github.com/dante-yg/Ensemble-Survival-Clock/releases)
+[![Python 3.9](https://img.shields.io/badge/python-3.9-blue.svg)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Code and pretrained model for the article:
 
