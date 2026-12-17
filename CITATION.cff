@@ -1,25 +1,33 @@
 cff-version: 1.2.0
 message: "If you use this code or model, please cite the article below."
 title: "Ensemble DNA methylation survival clock"
+abstract: "Code and pretrained weights for an ensemble DNA methylation survival clock that predicts all-cause mortality from 190 CpGs, trained in the Framingham Heart Study and externally validated in the Women's Health Initiative."
 type: software
 license: MIT
+version: 1.0.0
 repository-code: "https://github.com/dante-yg/Ensemble-Survival-Clock"
 authors:
   - family-names: Muthukumar
     given-names: Yugan Gogul
-    affiliation: "Department of Biological Science, Chosun University, Gwangju, Republic of Korea"
+    orcid: "https://orcid.org/0009-0003-8249-7734"
+    affiliation: "Department of Biological Science, College of Natural Sciences, Chosun University, Gwangju, Republic of Korea"
   - family-names: Vijayakumar
     given-names: Karthikeyan A.
-    affiliation: "Department of Biological Science, Chosun University, Gwangju, Republic of Korea"
+    affiliation: "Department of Biological Science, College of Natural Sciences, Chosun University, Gwangju, Republic of Korea"
   - family-names: Cho
     given-names: Gwang-Won
-    affiliation: "Department of Biological Science, Chosun University, Gwangju, Republic of Korea"
+    affiliation: "Department of Biological Science, College of Natural Sciences, Chosun University, Gwangju, Republic of Korea"
+identifiers:
+  - type: doi
+    value: 10.1016/j.mad.2026.112240
+    description: "The article this code accompanies"
 keywords:
   - epigenetic clock
   - DNA methylation
   - survival analysis
   - ensemble learning
   - mortality
+  - aging
 preferred-citation:
   type: article
   title: "Ensemble DNA methylation clock demonstrates Immune-metabolic aging signatures associated with mortality"
@@ -27,12 +35,14 @@ preferred-citation:
   volume: 233
   start: 112240
   year: 2026
+  month: 10
   doi: "10.1016/j.mad.2026.112240"
+  url: "https://doi.org/10.1016/j.mad.2026.112240"
   authors:
     - family-names: Muthukumar
       given-names: Yugan Gogul
+      orcid: "https://orcid.org/0009-0003-8249-7734"
     - family-names: Vijayakumar
       given-names: Karthikeyan A.
     - family-names: Cho
       given-names: Gwang-Won
-
